@@ -1,7 +1,11 @@
 import { useEffect, useRef } from 'react';
 import { useAppStore } from '../store/useAppStore';
 
-const SOCKET_URL = process.env.NEXT_PUBLIC_SOCKET_URL || 'http://localhost:5003';
+const SOCKET_URL =
+  process.env.NEXT_PUBLIC_SOCKET_URL ||
+  (process.env.NODE_ENV === 'production'
+    ? 'https://foodbridge-api-fe5e2.onrender.com'
+    : 'http://localhost:5003');
 
 export const useSocket = () => {
   const { user, addNotification, addMessageToChat, markChatMessagesSeen } = useAppStore();

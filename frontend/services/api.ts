@@ -10,7 +10,11 @@ export class ApiError extends Error {
   }
 }
 
-const BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5003/api';
+const BASE_URL =
+  process.env.NEXT_PUBLIC_API_URL ||
+  (process.env.NODE_ENV === 'production'
+    ? 'https://foodbridge-api-fe5e2.onrender.com/api'
+    : 'http://localhost:5003/api');
 
 interface FetchOptions extends RequestInit {
   body?: any;

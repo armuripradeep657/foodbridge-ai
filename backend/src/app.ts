@@ -35,7 +35,9 @@ app.use(
       if (!origin) return callback(null, true);
       
       const isAllowed = allowedOrigins.includes(origin) || 
-                        origin.endsWith('.vercel.app') || 
+                        origin.endsWith('.vercel.app') ||
+                        origin.endsWith('.web.app') ||
+                        origin.endsWith('.firebaseapp.com') ||
                         env.NODE_ENV === 'development';
                         
       if (isAllowed) {
