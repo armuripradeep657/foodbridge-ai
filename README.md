@@ -1,5 +1,7 @@
 # FoodBridge AI - Enterprise Surplus Food Redistribution Platform
 
+[Live Website](https://armuripradeep657.github.io/foodbridge-ai/) | [GitHub Repository](https://github.com/armuripradeep657/foodbridge-ai)
+
 FoodBridge AI is a state-of-the-art, monorepo-structured full-stack Mobile + Web ecosystem designed to prevent food waste. It automates safe redistribution by running microbiological mathematical decay simulations and matching surplus listings to the closest registered NGOs in real-time.
 
 ---
